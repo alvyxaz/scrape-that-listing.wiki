@@ -8,25 +8,25 @@ In general, **Master Server** is a type of server to which everything connects (
 
 Master Server Framework is a framework designed to kick-start the development of such server.
 
-#### Why And When Would You Want To Have A Master Server
-
-TODO
-
 #### A Few Points About The Framework
 
-* **UI is decoupled from the functionality** - UI components are included in the asset mainly to demonstrate how you can use the API. For example, if you want to display Game Servers list in a special way, you don't have to use the example provided - you can make request to server, and display the data received however you want
-* **Source code should not be edited** - asset will be updated regularly, and your changes might get lost in the process of updating. To avoid this, modify functionality by extending classes and listening to events.
-* **You don't have to use everything** - framework can be useful for many games, but not many games will need all the functionality. Sometimes, all you need is authorization and some custom code for the game.
-
+* ℹ️ **UI is decoupled from the functionality** - UI components are included in the asset mainly to demonstrate how you can use the API. For example, if you want to display Game Servers list in a special way, you don't have to use the example provided - you can make request to server, and display the data received however you want
+* ⚠️ **Source code should not be edited** - asset will be updated regularly, and your changes might get lost in the process of updating. To avoid this, modify functionality by extending classes and listening to events.
+* ℹ️ **You don't have to use everything** - framework can be useful for many games, but not many games will need all the functionality. Sometimes, all you might need is authorization and a custom module
 ## Workflow Example
 
-This section should
+### 1. Making a Game Prototype
 
 Lets say you have made a single-scene FPS prototype. The game goes like this: 
+
 1. You open the game, and you're instantly in the game scene
 2. You click the "Host" button, your character spawns and starts playing the game.
 
 You decided that this game is not yet ready for production, and it would be way better if there was authentication and games list, so you purchase the Master Server Framework.
+
+### 2. Starting The Master Server
+
+You  
 
 ## FAQ
 
