@@ -26,8 +26,6 @@ For example, let's say you're making a game in which you can shoot other people 
 
 ## Master Server Structure
 
-ℹ️ In this guide, I will refer to **Server** as an application/process (not the machine) which listens to a specific port.
-
 **Master Server** itself is actually a pretty simple script, which:
 * Listens to a specific port for clients, so that clients can connect to master server
 * Looks for modules in the scene and initializes them.
@@ -59,3 +57,10 @@ So, to add new functionality (shop) to the master server, we can create a **Shop
 When working on a game, your Master Server will be a combination of custom modules and modules from the framework
 
 :link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
+
+## The Whole Servers And Clients "thing"
+
+ℹ️ In this guide, I will refer to **Server** as an **application**/process (not the machine) which listens to a specific port.
+
+This section should help you with one of the most difficult concept of the framework to grasp - servers within Unity.
+
