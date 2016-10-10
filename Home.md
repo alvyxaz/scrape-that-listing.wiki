@@ -30,8 +30,17 @@ For example, let's say you're making a game in which you can shoot other people 
 
 **Master Server** itself is actually a pretty simple script, which:
 * Listens to a specific port for clients, so that clients can connect to master server
-* Initializes all of the modules
+* Looks for modules in the scene and initializes them.
 
+You can start the Master Server in **any scene** by creating a game object and adding `Master` component to it. Here's an example of the most simple Master Server you can have:
+
+![](http://i.imgur.com/0eQIJPf.png)
+
+To add modules, you simple add new game objects and attach module components to them. It doesn't matter where you place your modules in the scene, for example:
+
+![](http://i.imgur.com/Cv05aoI.png)
+
+⚠️ Some of the modules have dependencies (other modules they depend on). If you add such a module without adding it's dependency, its `.Initialize(IMaster master)` method **will not be called**.
 
 ## Modules explained
 
