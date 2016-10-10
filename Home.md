@@ -1,3 +1,5 @@
+# Guide to Framework
+
 This guide is intended to give you a general introduction on how the framework works and how you can use it in your game.
 
 ## What is The Master Server Framework
