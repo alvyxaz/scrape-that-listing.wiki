@@ -60,7 +60,7 @@ When working on a game, your Master Server will be a combination of custom modul
 
 :link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
 
-## The Whole Servers And Clients "thing"
+## How To Structure Your Game And Servers
 
 ℹ️ In this guide, I will refer to **Server** as an **application**/process (not the machine) which listens to a specific port.
 
