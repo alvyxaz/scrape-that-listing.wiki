@@ -44,4 +44,9 @@ To add modules, you simple add new game objects and attach module components to 
 
 ## Modules explained
 
+:link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
+
+As described above, master server merely initializes other modules
+
 ![](http://i.imgur.com/JxvmvFQ.png)
+
