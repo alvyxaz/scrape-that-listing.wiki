@@ -8,7 +8,7 @@ Master Server Framework is a framework designed to kick-start the development of
 
 #### Why And When Would You Want To Have A Master Server
 
-
+TODO
 
 #### A Few Points About The Framework
 
@@ -18,9 +18,14 @@ Master Server Framework is a framework designed to kick-start the development of
 
 #### When To Consider Including Framework Into Your Game
 
-You can start using the framework at the same time you start your game, or you can integrate it into an existing game.
+You can start using the framework at the same time you start developing your game, or you can integrate it into an existing game.
 
-When I work on games, I like to concentrate on the gameplay first (for example, making a basic uNET prototype). After I have the prototype, I include the framework and start working on game-specific modules and import the ones that are already within the framework, to reduce the amount of work.
+When I work on games, I like to concentrate on the gameplay first (for example, making a basic uNET prototype). After I have the prototype, I include the framework and start working on game-specific modules. To reduce the amount of work, I would also include some of the pre-made modules from the framework.
+
+For example, let's say you're making a game in which you can shoot other people and gain coins after killing them. You can make the whole game without a central server, and when it's ready, you can integrate the Master Server Framework to implement authentication, chat and other features.
 
 ## Master Server Structure
 
+ℹ️ In this guide, I will refer to **Server** as an application/process (not the machine) which listens to a specific port.
+
+## How Would You Work With The Framework
