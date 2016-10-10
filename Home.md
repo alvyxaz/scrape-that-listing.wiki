@@ -13,8 +13,8 @@ TODO
 #### A Few Points About The Framework
 
 * **UI is decoupled from the functionality** - UI components are included in the asset mainly to demonstrate how you can use the API. For example, if you want to display Game Servers list in a special way, you don't have to use the example provided - you can make request to server, and display the data received however you want
-* **Source code should not be edited** - you should 
-* **You don't have to use everything** - framework can be useful for many games, but not many games need all the functionality. Sometimes, all you need is authorization and some custom code
+* **Source code should not be edited** - asset will be updated regularly, and your changes might get lost in the process of updating. To avoid this, modify functionality by extending classes and listening to events.
+* **You don't have to use everything** - framework can be useful for many games, but not many games will need all the functionality. Sometimes, all you need is authorization and some custom code for the game.
 
 #### When To Consider Including Framework Into Your Game
 
@@ -28,6 +28,11 @@ For example, let's say you're making a game in which you can shoot other people 
 
 ℹ️ In this guide, I will refer to **Server** as an application/process (not the machine) which listens to a specific port.
 
-## How Would You Work With The Framework
+**Master Server** itself is actually a pretty simple script, which:
+* Listens to a specific port for clients, so that clients can connect to master server
+* Initializes all of the modules
 
 
+## Modules explained
+
+![](http://i.imgur.com/JxvmvFQ.png)
