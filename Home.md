@@ -44,8 +44,6 @@ To add modules, you simple add new game objects and attach module components to 
 
 ## Modules Explained
 
-:link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
-
 As described above, master server merely initializes other modules. You can find modules in the `Barebones/MasterModules/` folder.
 
 ![](http://i.imgur.com/JxvmvFQ.png)
@@ -54,6 +52,10 @@ A few words on modules:
 * Modules are intended to **add functionality to Master Server**.
 * Modules are unity components, and can be extended by extending their virtual methods.
 
-Let's say you've decided to add a shop to your game. Shop should be accessed through the main menu, while the player is not playing. Shop processes (buy/sell, etc.) should be handled in the central server (master server).
+Let's say you've decided to add a shop to your game. Shop processes (buy/sell, etc.) should be handled in the central server (master server).
 
 So, to add new functionality (shop) to the master server, we can create a **ShopModule**, which will handle buy / sell requests from clients.
+
+When working on a game, your Master Server will be a combination of custom modules and modules from the framework
+
+:link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
